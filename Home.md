@@ -18,7 +18,7 @@ Following diagram explains District Designer software architecture:
 
 #### Modules
 
-* District Designer Core Module
+* District Designer Core
 * Tokens Module
 * Users Module
 * Marketplace Module
